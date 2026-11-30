@@ -1,0 +1,30 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="从个人简历进入交互式银河，探索项目、产品、内容平台、爱好和共享资源。">
+<title>个人轨道 · Personal Orbit</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="home">
+<header class="shell top"><a class="brand" href="#"><span class="mark">✳</span><span>个人轨道<small>PERSONAL ORBIT</small></span></a><nav aria-label="主导航"><a href="#sections">简历目录</a><a href="#galaxy" class="pill">进入银河 <span>✦</span></a></nav></header>
+<main class="shell">
+<section class="hero">
+<div class="intro"><p class="eyebrow"><i></i> 个人简历 <span> / </span> PORTFOLIO</p><h1>你好，我是<span>你的名字<span class="period">.</span></span></h1><p class="bio">这里是我的个人简历。你可以从目录了解我的项目、产品与兴趣，也可以进入银河，沿着五颗星球探索。</p><a href="#galaxy" class="primary">探索我的银河 <b>✦</b></a></div>
+<figure class="art"><canvas id="hero-art" aria-hidden="true"></canvas><figcaption><span><i></i> 个人星图</span><span>ORBIT MAP</span></figcaption></figure>
+</section>
+<section id="sections" aria-labelledby="sections-title"><div class="section-head"><div><p class="eyebrow">EXPLORE THE PORTFOLIO</p><h2 id="sections-title">简历目录</h2></div><p>点击板块，定位到对应的星球</p></div><div id="cards" class="cards"></div></section>
+</main>
+<footer class="shell footer"><span>✳ &nbsp; 个人轨道</span><a href="#">回到顶部</a></footer>
+</div>
+<section id="space" hidden aria-label="银河星图">
+<canvas id="galaxy-art" aria-hidden="true"></canvas>
+<header class="space-head"><a class="brand" href="#"><span class="mark">✳</span><span>个人轨道<small>PERSONAL ORBIT</small></span></a><a class="pill" href="#">返回简历</a></header>
+<div class="space-title"><p class="eyebrow">PERSONAL ORBIT</p><h2 id="space-heading" tabindex="-1">银河星图</h2><p>上下拖动，从上方或下方观察 · 滚轮或双指缩放 · 点击星球查看板块</p></div>
+<div id="planets"></div>
+<nav id="space-nav" aria-label="星球导航"></nav>
+</section>
+<main id="detail" class="shell detail" hidden><header class="top"><a class="brand" href="#"><span class="mark">✳</span> 个人轨道</a><a class="pill" id="return-space" href="#galaxy">返回银河</a></header><div id="detail-content"></div></main>
+</body></html>
